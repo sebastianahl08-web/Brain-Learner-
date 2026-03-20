@@ -1,0 +1,5 @@
+{
+  "name": "3D Brain Explorer",
+  "description": "An interactive 3D model of a realistic human brain that you can rotate and zoom.",
+  "requestFramePermissions": []
+}
